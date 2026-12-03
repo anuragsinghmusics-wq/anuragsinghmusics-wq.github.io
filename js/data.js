@@ -1,0 +1,505 @@
+/**
+ * Portfolio single-source-of-truth dataset.
+ * All metrics, timelines, URLs, and benchmarks are grounded directly in
+ * verified repository READMEs and resume records.
+ */
+
+export const PROFILE = {
+  name: "Anurag Kumar",
+  handle: "anuragsinghmusics-wq",
+  institution: "Indian Institute of Information Technology (IIIT), Raichur",
+  degree: "B.Tech in Computer Science and Engineering",
+  graduation: "2023 – Expected May 2027",
+  location: "Raichur / Jaipur, India",
+  availability: "Open to 2027 New Grad & AI / SDE Internships",
+  email: "anuragsinghmusics@gmail.com",
+  phone: "+91 9256508398",
+  links: {
+    github: "https://github.com/anuragsinghmusics-wq",
+    linkedin: "https://www.linkedin.com/in/anurag-singh-398a70322/",
+    tensortonic: "https://www.tensortonic.com/profile/anuragsinghmusics",
+    portfolio: "https://anuragsinghmusics-wq.github.io",
+    // Add exact profile URLs here if desired (left blank rather than guessing):
+    leetcode: "",
+    geeksforgeeks: "",
+  },
+  tracks: {
+    all: {
+      id: "all",
+      label: "All Engineering",
+      headline: "AI / ML Systems Engineer & Distributed Software Engineer",
+      tagline:
+        "I architect grounded LLM/Agentic RAG pipelines, INT8 edge vision inference, and fault-tolerant distributed backends that pass deterministic evaluation gates.",
+      coursework: [
+        "Machine Learning & Deep Learning",
+        "Natural Language Processing & DLMI",
+        "Data Structures & Algorithms",
+        "Operating Systems & DBMS",
+        "Distributed Systems & Networks",
+        "Probability, Statistics & OOD",
+      ],
+      kpis: [
+        { value: "-35%", label: "LLM & Edge p95 Latency", detail: "Jitter backoff & INT8 ONNX/TensorRT" },
+        { value: "88.56%", label: "YOLOv8s mAP@0.50", detail: "31.3 ms p95, -58.2% VRAM" },
+        { value: "81.7%", label: "Legal RAG Outcome Acc", detail: "+0.208 via disposition gating" },
+        { value: "500+", label: "DSA Problems Solved", detail: "LeetCode & GeeksforGeeks (C++)" },
+      ],
+    },
+    ai: {
+      id: "ai",
+      label: "AI / ML Engineer",
+      headline: "AI / ML Engineer — LLMs, Agentic RAG, Computer Vision & Eval Systems",
+      tagline:
+        "Building grounded multi-agent LLM workflows, QLoRA post-trained retrieval loops, INT8 quantized edge vision pipelines, and automated evaluation gates.",
+      coursework: [
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Deep Learning for Medical Imaging",
+        "Probability & Statistics",
+        "Data Structures & Algorithms",
+      ],
+      kpis: [
+        { value: "+0.162", label: "2WikiMultihopQA F1 Gain", detail: "3B QLoRA distilled from 7B traces" },
+        { value: "31.3 ms", label: "INT8 Edge Vision p95", detail: "-35.1% latency vs FP32 baseline" },
+        { value: "0.801", label: "Indian Legal Micro-F1", detail: "InLegalBERT + BiGRU (+0.116)" },
+        { value: "-30%", label: "Production LLM Token Cost", detail: "AST-grounded validation gates" },
+      ],
+    },
+    sde: {
+      id: "sde",
+      label: "Software Development Engineer",
+      headline: "Software Development Engineer — Distributed Systems, APIs & Full-Stack Cloud",
+      tagline:
+        "Engineering idempotent payment rails, 6-phase cloud migration state machines, sub-50 ms browser PTY terminals, and high-coverage Dockerized microservices.",
+      coursework: [
+        "Data Structures & Algorithms",
+        "Object-Oriented Design (C++/Java)",
+        "Operating Systems",
+        "Database Management Systems",
+        "Distributed Systems",
+        "Computer Networks",
+      ],
+      kpis: [
+        { value: "173", label: "Orchestrator Tests @ 88.6%", detail: "FastAPI, Celery, Redis, DynamoDB" },
+        { value: "<50 ms", label: "API & xterm.js PTY Latency", detail: "Deebug, VisaPay & Browser IDE" },
+        { value: "0", label: "Axe-Core WCAG Violations", detail: "WCAG 2.0 AA / Section 508 fintech" },
+        { value: ">90%", label: "Prod Worker Test Coverage", detail: "8-phase SSE state machine" },
+      ],
+    },
+  },
+};
+
+export const EXPERIENCE = [
+  {
+    id: "dee-design-house",
+    role: "AI Engineer Intern",
+    company: "Dee Design House Pvt. Ltd.",
+    period: "Jun 2026 – Aug 2026",
+    location: "Jaipur, India",
+    repoUrl: "https://github.com/anuragsinghmusics-wq/AI-Code-Analyzer-and-Report-maker-Agent",
+    repoLabel: "AI-Code-Analyzer-and-Report-maker-Agent",
+    stack: ["Python", "Node.js", "PostgreSQL", "Redis", "Tree-sitter AST", "Docker", "SSE", "LangGraph"],
+    impactTags: ["-35% Execution Latency", "-30% Token / API Costs", ">90% Test Coverage", "15+ Production Repos"],
+    bullets: {
+      all: [
+        "Architected an autonomous multi-phase LLM code-analysis pipeline and async worker service (Python, Node.js, PostgreSQL, Redis) running an 8-phase SSE state machine across 15+ repositories.",
+        "Built Tree-sitter Abstract Syntax Tree (AST) verification and deterministic static validation gates to detect circular dependencies and ground LLM claims in source code without hallucinations.",
+        "Engineered a fault-tolerant LLM API orchestrator and job scheduler using exponential backoff with full jitter, cutting execution latency by 35% and API/token costs by 30%.",
+        "Evaluated outputs against regression test sets (>90% unit and integration coverage) and shipped containerized Docker workflows in daily Agile sprints.",
+      ],
+      ai: [
+        "Architected an autonomous multi-phase LLM code-analysis pipeline and worker service (Python, Node.js, PostgreSQL, Redis) across 15+ repos.",
+        "Built Tree-sitter AST verification and deterministic validation gates to ground generated claims in source code and eliminate hallucinations.",
+        "Engineered fault-tolerant LLM API orchestration with exponential backoff and full jitter, reducing execution latency by 35% and token costs by 30%.",
+        "Evaluated model outputs against regression test sets (>90% coverage) and deployed containerized Docker AI workflows in Agile sprints.",
+      ],
+      sde: [
+        "Architected a multi-tier backend analysis service and async worker (Node.js, Python, PostgreSQL, Redis) running an 8-phase state machine over SSE.",
+        "Engineered a fault-tolerant job scheduler with exponential backoff and full jitter across 15+ repositories, cutting latency by 35% and API costs by 30%.",
+        "Built Tree-sitter Abstract Syntax Tree (AST) static analysis engines to detect circular dependencies and verify code structure deterministically.",
+        "Containerized services with Docker (>90% unit and integration test coverage) and shipped production updates in daily Agile code reviews.",
+      ],
+    },
+  },
+  {
+    id: "iiitr-ta",
+    role: "Teaching Assistant — Data Structures & Operating Systems",
+    company: "Indian Institute of Information Technology (IIIT), Raichur",
+    period: "Academic Term",
+    location: "Raichur, India",
+    repoUrl: "",
+    repoLabel: "",
+    stack: ["C++", "Data Structures", "Operating Systems", "Algorithms", "Debugging"],
+    impactTags: ["DSA & OS Mentorship", "Lab & Code Reviews"],
+    bullets: {
+      all: [
+        "Guided undergraduate cohorts through Data Structures and Operating Systems concepts, algorithmic problem decomposition, and systems debugging labs.",
+      ],
+      ai: [
+        "Mentored students in Data Structures and Operating Systems fundamentals supporting efficient algorithmic design and compute optimization.",
+      ],
+      sde: [
+        "Mentored undergraduate cohorts on Data Structures, C++ memory/pointer safety, OS concurrency, scheduling, and lab evaluations.",
+      ],
+    },
+  },
+];
+
+export const PROJECTS = [
+  {
+    id: "jusbuild-legal",
+    title: "JusBuild on Indian Legal Judgments",
+    subtitle: "100% Open-Source Legal RAG, 10-Variant Sequence Ablation & Disposition Gating",
+    categories: ["ai", "research"],
+    trackPriority: { all: 1, ai: 1, sde: 9 },
+    featured: true,
+    date: "Nov 2026",
+    repoUrl: "https://github.com/anuragsinghmusics-wq/JusBuild-Paper-Implementation-on-Indian-Legal-Dataset",
+    demoUrl: "",
+    headlineMetric: "0.801 Micro-F1 · 81.7% Verdict Acc",
+    metrics: [
+      { k: "13-Class Micro-F1", v: "0.801 ± 0.004" },
+      { k: "RAG vs Pure LLM", v: "+0.082 ROUGE-L" },
+      { k: "Oracle Outcome Acc", v: "60.8% → 81.7%" },
+      { k: "Citation Leakage", v: "75.3% → 45.2%" },
+    ],
+    stack: ["PyTorch", "InLegalBERT", "BiGRU + CRF", "BGE-M3", "ChromaDB", "Qwen2.5-7B (NF4)"],
+    summary:
+      "Faithful, zero-API-key re-implementation and extension of Buffa et al. (CLSR 2025) across 275 Indian judicial decisions (31,865 sentences, 13 rhetorical roles) with paired bootstrap significance over 120 evaluations.",
+    highlights: [
+      "Diagnosed why the paper's Pair-Classifier CRF rewiring regresses (-0.070 micro-F1) and solved discontinuity with relative-position features + BiGRU (0.801 vs 0.686 linear CRF; +0.116 over baseline).",
+      "Connected predicted segmentation end-to-end into Chroma HNSW + BGE-M3 retrieval (`n_cand=50` boosts Dev MRR 0.311 → 0.416) and Qwen2.5-7B-Instruct generation.",
+      "Demonstrated disposition gating raises outcome accuracy from 60.8% to 81.7% (97.6% on DISMISS) and slashes Criminal foreign-citation leakage from 75.3% to 32.9%.",
+    ],
+    architecture: "Sentences → InLegalBERT + Pos + BiGRU → 5 Coarse Sections → BGE-M3 + ChromaDB (L2) → Disposition Gate → Qwen2.5-7B RAG Draft",
+  },
+  {
+    id: "agentic-rag",
+    title: "Agentic RAG Failure Analysis & QLoRA Post-Training",
+    subtitle: "Multi-Hop QA Benchmark, 7-Class Failure Taxonomy & 7B→3B Teacher Trace SFT",
+    categories: ["ai", "research"],
+    trackPriority: { all: 2, ai: 2, sde: 10 },
+    featured: true,
+    date: "Nov 2026",
+    repoUrl: "https://github.com/anuragsinghmusics-wq/Agentic-RAG-Failure-Analysis-Model-Benchmark-Tool-Calling",
+    demoUrl: "",
+    headlineMetric: "+0.162 F1 via 3B QLoRA",
+    metrics: [
+      { k: "HotpotQA 3B F1", v: "0.508 → 0.616" },
+      { k: "MuSiQue 3B F1", v: "0.200 → 0.295" },
+      { k: "2WikiMultihop 3B", v: "0.325 → 0.487" },
+      { k: "Failure Taxonomy", v: "7 Audited Modes" },
+    ],
+    stack: ["PyTorch", "Qwen2.5-3B / 7B", "4-bit QLoRA", "BGE-small-en-v1.5", "JSON Tool Calling", "Bootstrap CIs"],
+    summary:
+      "End-to-end research harness comparing No Retrieval, Fixed RAG, and multi-hop JSON tool-calling Agentic RAG loops, distilling filtered 7B teacher traces into a 3B SLM.",
+    highlights: [
+      "Evaluated identical BGE-small dense indices across HotpotQA, MuSiQue, and 2WikiMultihopQA under a 6-turn tool-calling budget (`search` / `finish` JSON actions).",
+      "Formalized a 7-class primary failure taxonomy tracking answer quality, retrieval recall, JSON tool-call validity, and completion rate.",
+      "Filtered clean, verified 7B teacher traces to fine-tune Qwen2.5-3B with 4-bit QLoRA, beating even the 7B base agent on HotpotQA (0.616 vs 0.587) and 2WikiMultihopQA (0.487 vs 0.400).",
+    ],
+    architecture: "Multi-Hop Query → BGE-small Dense Index → 6-Turn JSON Agent Loop → 7-Class Failure Auditor → Filtered 7B Traces → QLoRA 3B Adapter",
+  },
+  {
+    id: "edge-vision",
+    title: "Industrial Edge Vision — YOLOv8s INT8 & Eval Gates",
+    subtitle: "Real-Time PPE Surveillance, TensorRT/ONNX INT8 (-35% p95) & 7-Failure CI/CD Gate",
+    categories: ["ai", "systems"],
+    trackPriority: { all: 3, ai: 3, sde: 4 },
+    featured: true,
+    date: "Nov 2026",
+    repoUrl: "https://github.com/anuragsinghmusics-wq/industrial-edge-vision-pipeline",
+    demoUrl: "https://industrial-edge-vision-pipeline-aunyekockqwqfastl7s3df.streamlit.app/",
+    headlineMetric: "31.3 ms p95 · 88.56% mAP@50",
+    metrics: [
+      { k: "mAP@0.50 (FP32)", v: "88.56%" },
+      { k: "p95 Latency", v: "48.2 → 31.3 ms" },
+      { k: "Throughput", v: "20.7 → 31.9 FPS" },
+      { k: "GPU VRAM", v: "1,820 → 760 MB" },
+    ],
+    stack: ["YOLOv8s", "PyTorch", "ONNX Runtime", "TensorRT INT8", "FastAPI", "Docker", "Prometheus", "Streamlit"],
+    summary:
+      "24/7 factory PPE compliance pipeline fine-tuned on 2,200 industrial images across 5 classes, quantized to INT8 with decoupled RTSP ingestion and automated release gates.",
+    highlights: [
+      "Fine-tuned YOLOv8s (11.2M params) to 88.56% mAP@0.50, 90.46% precision, and 83.07% recall across helmets, vests, boots, gloves, and workers.",
+      "Applied entropy-calibrated INT8 PTQ via ONNX Runtime / TensorRT + async ring-buffer queue (`maxlen=2`), cutting p95 latency by 35.1% and VRAM by 58.2% with only -1.18% mAP@50:95 delta.",
+      "Built an automated 7-failure-mode evaluation gate enforcing <=35 ms p95 SLA, <=2.5% machinery FPR, and >=85% critical safety recall before container release.",
+    ],
+    architecture: "25 FPS RTSP Stream → Async Ring Buffer → INT8 YOLOv8s (ONNX/TRT) → Spatial PPE Engine → <45 ms MQTT Alerts + 7-Mode Eval Gate",
+  },
+  {
+    id: "aws-orchestrator",
+    title: "AWS Cloud Workflow Orchestrator & Migration Engine",
+    subtitle: "6-Phase Finite State Machine, Full-Jitter Backoff, DLQ Replay & 173 Automated Tests",
+    categories: ["systems"],
+    trackPriority: { all: 4, ai: 8, sde: 1 },
+    featured: true,
+    date: "Nov 2026",
+    repoUrl: "https://github.com/anuragsinghmusics-wq/aws-cloud-workflow-orchestrator",
+    demoUrl: "",
+    headlineMetric: "173 Tests @ 88.6% Cov",
+    metrics: [
+      { k: "Automated Tests", v: "173 Passed" },
+      { k: "Code Coverage", v: "88.6%" },
+      { k: "Security Scan", v: "Bandit Clean" },
+      { k: "State Machine", v: "6-Phase FSM" },
+    ],
+    stack: ["Python 3.12", "FastAPI", "PostgreSQL 16", "Redis 7", "Celery 5.4", "React 18", "Alembic", "Docker"],
+    summary:
+      "Enterprise distributed migration engine orchestrating zero-data-loss replication into Amazon DynamoDB and AWS S3 with SHA-256 idempotency, DLQ quarantine, and live telemetry.",
+    highlights: [
+      "Governed every migration through a deterministic 6-phase FSM (PENDING → EXTRACTING → TRANSFORMING → LOADING → VERIFYING → COMPLETED) with SHA-256 staging checksums.",
+      "Implemented 25-item DynamoDB batch writes with full-jitter exponential backoff, circuit breakers, and Dead Letter Queue replay for poison-pill isolation.",
+      "Verified with Alembic schema migrations, Locust concurrency stress tests, Bandit static security gates, and Prometheus/Grafana observability.",
+    ],
+    architecture: "React 18 / CI → FastAPI ASGI (JWT + API Key) → PostgreSQL Control Plane + Redis/Celery Workers → S3 Staging + DynamoDB Batch + DLQ",
+  },
+  {
+    id: "visapay",
+    title: "VisaPay — Accessible Multi-Rail Payment Gateway",
+    subtitle: "UUID Idempotency, 3DS 2.0, ISO/IEC 18004 UPI QR & WCAG 2.0 AA (0 Violations)",
+    categories: ["systems", "fullstack"],
+    trackPriority: { all: 5, ai: 9, sde: 2 },
+    featured: true,
+    date: "Nov 2026",
+    repoUrl: "https://github.com/anuragsinghmusics-wq/visapay-accessible-payment-gateway",
+    demoUrl: "",
+    headlineMetric: "0 WCAG Violations · <50 ms API",
+    metrics: [
+      { k: "Axe-Core Audit", v: "0 Violations" },
+      { k: "Checkout Drop-Off", v: "-28%" },
+      { k: "API Latency", v: "<50 ms" },
+      { k: "Idempotency", v: "UUIDv4 + Cache" },
+    ],
+    stack: ["TypeScript 5.4", "React 18", "Express 4", "Prisma ORM", "PostgreSQL", "Zod", "OWASP", "Docker"],
+    summary:
+      "Multi-rail payment processor and merchant console supporting Cards (3DS 2.0 + 3D Visualizer), scannable UPI QR, NetBanking, Wallets, and EMI with strict OOD and WCAG 2.0 AA engineering.",
+    highlights: [
+      "Enforced API idempotency via unique request keys and conditional database writes (`X-Cache-Lookup: HIT`), preventing duplicate charges across network retries.",
+      "Modeled payment rails via Factory + Strategy + FSM patterns using private `#` ECMAScript encapsulation for PAN/CVV protection and HMAC-SHA256 webhook signatures.",
+      "Achieved 0 Axe-Core WCAG 2.0 AA / Section 508 violations with FocusTrap modals, SkipLink, LiveAnnouncer, Luhn Mod-10 validation, and accessible chart table toggles.",
+    ],
+    architecture: "WAI-ARIA React Client (3D Card / QR / 3DS2) → Express + Zod + Idempotency Filter → RiskEngine + Factory/Strategy OOD → Prisma + HMAC Webhooks",
+  },
+  {
+    id: "deebug-analyzer",
+    title: "Deebug — AI Code Analyzer & Report Card Agent",
+    subtitle: "Tree-sitter AST Static Grounding, 13-Phase LangGraph Pipeline & Technical Defense",
+    categories: ["ai", "systems"],
+    trackPriority: { all: 6, ai: 4, sde: 5 },
+    featured: true,
+    date: "Oct 2026",
+    repoUrl: "https://github.com/anuragsinghmusics-wq/AI-Code-Analyzer-and-Report-maker-Agent",
+    demoUrl: "",
+    headlineMetric: "13-Phase AST + LLM Audit",
+    metrics: [
+      { k: "Pipeline Phases", v: "13 Streamed (SSE)" },
+      { k: "Static Engine", v: "Tree-sitter AST" },
+      { k: "Composite Rubric", v: "65% Audit / 35% Pitch" },
+      { k: "LLM Routing", v: "Multi-Provider Failover" },
+    ],
+    stack: ["TypeScript", "Next.js 14", "LangGraph.js", "Tree-sitter", "Turborepo", "SSE", "Groq / Gemini"],
+    summary:
+      "Autonomous codebase auditing platform ingesting GitHub URLs, ZIPs, or snippets to compute AST complexity graphs, run parallel LLM reviewers, and conduct interactive developer defense interviews.",
+    highlights: [
+      "Extracts AST functions, classes, cyclomatic complexity, and dependency graphs deterministically via Tree-sitter before invoking LLMs.",
+      "Orchestrates parallel LangGraph reviewers (Architecture, Security, Performance, Data Flow, Logic, Code Quality) with automatic multi-provider failover.",
+      "Streams 13 phases live over SSE and generates voice-capable architectural defense questions + 10 codebase-tailored MCQs.",
+    ],
+    architecture: "GitHub / ZIP Ingestion → Tree-sitter AST Metrics → Parallel LangGraph Reviewers + Failover → SSE Tracker → Report Card + Defense Interview",
+  },
+  {
+    id: "deebug-tutor",
+    title: "Deebug — Guardrailed Socratic AI DSA Tutor",
+    subtitle: "11-Node LangGraph Pipeline, 5-Layer Anti-Leak Safety & Persistent Long-Term Memory",
+    categories: ["ai", "fullstack"],
+    trackPriority: { all: 7, ai: 5, sde: 6 },
+    featured: true,
+    date: "Nov 2026",
+    repoUrl: "https://github.com/anuragsinghmusics-wq/AI-DSA-CHATBOT-TUTOR",
+    demoUrl: "https://ai-dsa-chatbot-tutor.ai.studio",
+    headlineMetric: "5-Layer Anti-Leak · 3,000+ Problems",
+    metrics: [
+      { k: "LangGraph Nodes", v: "11 Stateful" },
+      { k: "Safety Stack", v: "5-Layer Guardrail" },
+      { k: "Indexed Problems", v: "3,000+" },
+      { k: "Backend Latency", v: "<50 ms (Redis)" },
+    ],
+    stack: ["Next.js 14", "TypeScript", "LangGraph.js", "Gemini", "Prisma", "PostgreSQL / SQLite", "Redis", "Monaco"],
+    summary:
+      "Full-stack Socratic DSA tutor that guides students through dry runs and hints without ever leaking direct solution code, backed by persistent cross-session Long-Term Memory.",
+    highlights: [
+      "Implemented a 5-layer anti-leak guardrail stack: input intent classification, strict prompt constraints, 50+ regex patterns, heuristic code-density checks, and an independent Judge LLM auditor.",
+      "Built persistent Long-Term Memory tracking student misconceptions, preferred language, strengths, and A2Z/MNC problem roadmaps across sessions.",
+      "Engineered a rate-limited Next.js/PostgreSQL/Redis backend serving 3,000+ indexed problems at <50 ms with an integrated Monaco workspace and live SSE streaming.",
+    ],
+    architecture: "Monaco + A2Z Sheet UI → Next.js Rate-Limited API (<50 ms) → 11-Node LangGraph + LTM → 5-Layer Anti-Leak Guardrail + Judge LLM → SSE",
+  },
+  {
+    id: "online-code-editor",
+    title: "Online Code Editor — Browser IDE & 19-Lang Sandbox",
+    subtitle: "Monaco + WebContainers HMR + Sub-50 ms Bidirectional xterm.js PTY Terminal",
+    categories: ["systems", "fullstack"],
+    trackPriority: { all: 8, ai: 10, sde: 3 },
+    featured: true,
+    date: "Oct 2026",
+    repoUrl: "https://github.com/anuragsinghmusics-wq/Online_Code_Editor",
+    demoUrl: "",
+    headlineMetric: "19 Languages · <50 ms PTY",
+    metrics: [
+      { k: "Execution Targets", v: "19 Languages" },
+      { k: "Terminal Latency", v: "<50 ms Bidirectional" },
+      { k: "Full-Stack Boot", v: "WebContainers HMR" },
+      { k: "Git Integration", v: "Import / OAuth Export" },
+    ],
+    stack: ["React 19", "TypeScript", "Vite", "Zustand", "Monaco Editor", "WebContainers", "Socket.IO", "node-pty", "Docker"],
+    summary:
+      "Browser-based cloud IDE pairing VS Code's Monaco Editor, in-browser WebContainers live previews, bidirectional `xterm.js` PTY sessions, and an isolated 19-language execution sandbox.",
+    highlights: [
+      "Built multi-tab Monaco editing with drag-and-drop OS file ingestion, tree file explorer, and `package.json` dependency inspection.",
+      "Engineered sub-50 ms bidirectional `xterm.js` terminal sessions synced with backend PTY resize events over Socket.IO / `node-pty`.",
+      "Integrated isolated Docker/Piston multi-language execution across C++, Java, Go, Python, Rust, TypeScript, and GitHub OAuth repo import/export.",
+    ],
+    architecture: "React 19 + Monaco + xterm.js ↔ Socket.IO / node-pty (<50 ms) + WebContainers HMR ↔ Express + Isolated 19-Lang Sandbox",
+  },
+  {
+    id: "cinespark",
+    title: "CineSpark — Scalable Spark ALS Recommender",
+    subtitle: "MovieLens 25M Matrix Factorization (-23.6% RMSE) & +53% Implicit Hit Rate@10",
+    categories: ["ai", "research"],
+    trackPriority: { all: 9, ai: 6, sde: 7 },
+    featured: false,
+    date: "Nov 2026",
+    repoUrl: "https://github.com/anuragsinghmusics-wq/spark-als-movie-recommender",
+    demoUrl: "",
+    headlineMetric: "-23.6% RMSE · +53.1% Hit@10",
+    metrics: [
+      { k: "Dataset Scale", v: "25M Ratings" },
+      { k: "Explicit RMSE", v: "1.061 → 0.811" },
+      { k: "Hit Rate@10", v: "9.95% → 15.23%" },
+      { k: "MAP@10 Lift", v: "+38.18% (0.0561)" },
+    ],
+    stack: ["Apache Spark 3.5", "PySpark MLlib", "ALS", "Streamlit", "Python"],
+    summary:
+      "Distributed collaborative filtering pipeline trained on 25,000,095 MovieLens ratings across 162,541 users and 59,047 movies with 3-run statistical verification and scaling benchmarks.",
+    highlights: [
+      "Reduced explicit rating RMSE by 23.6% (1.0610 global mean → 0.8109 ALS; identified `k=50, λ=0.1` as the 6.3-min production sweet spot vs 90-min `k=100`).",
+      "Achieved +53.07% relative lift in Hit Rate@10 (`15.23% ± 0.19%`) and +38.18% lift in MAP@10 across 160,776 active users over 3 seeded Leave-One-Out runs.",
+    ],
+    architecture: "MovieLens 25M → Spark 200-Partition Shuffle → Explicit & Implicit ALS (α=40) → 3-Run Eval + Scaling Study → Streamlit Demo",
+  },
+  {
+    id: "predex-legal",
+    title: "Legal Judgment Prediction (PreDEx Hierarchical NLP)",
+    subtitle: "8,192-Token Overlapping Window InLegalBERT Benchmark",
+    categories: ["ai", "research"],
+    trackPriority: { all: 10, ai: 7, sde: 11 },
+    featured: false,
+    date: "Jun 2026",
+    repoUrl: "https://github.com/anuragsinghmusics-wq/legal-judgement-prediction",
+    demoUrl: "",
+    headlineMetric: "75.68% ROC-AUC · 68.27% Acc",
+    metrics: [
+      { k: "Accuracy", v: "68.27%" },
+      { k: "Macro-F1", v: "68.14%" },
+      { k: "ROC-AUC", v: "75.68%" },
+      { k: "Context Window", v: "8,192 Tokens" },
+    ],
+    stack: ["PyTorch", "InLegalBERT", "HuggingFace", "Transformers", "NLP"],
+    summary:
+      "Hierarchical transformer pipeline encoding long Indian legal case facts up to 8,192 tokens via overlapping 512-token chunks (`stride=256`, `max_chunks=16`).",
+    highlights: [
+      "Outperformed fine-tuned BERT-base (59.20% acc / 63.27% AUC), Zero-Shot BART-MNLI (49.60% acc), and TF-IDF SVM (67.02% acc) on PreDEx.",
+    ],
+    architecture: "Long Legal Case (<=8,192 tokens) → 16 Overlapping Chunks (512/256) → InLegalBERT Encoder → Hierarchical Aggregation → Outcome Head",
+  },
+];
+
+export const SKILLS = {
+  ai: [
+    { group: "AI, Deep Learning & LLMs", items: ["PyTorch", "Transformers (BERT / InLegalBERT)", "YOLOv8s", "Agentic RAG", "LangGraph", "QLoRA / SFT", "LLM-as-a-Judge", "Eval Harnesses", "OpenCV"] },
+    { group: "Data Science & Big Data", items: ["Python (Proficient)", "Apache Spark (MLlib)", "Scikit-learn", "XGBoost / LightGBM", "Pandas & NumPy", "Matplotlib", "SQL", "Cross-Validation & Bootstrap CIs"] },
+    { group: "MLOps & Edge Inference", items: ["ONNX Runtime", "TensorRT", "INT8 Quantization", "FastAPI", "Docker", "PostgreSQL", "Redis", "Prometheus", "CI/CD Eval Gates"] },
+    { group: "Languages & Foundations", items: ["Python", "C++", "TypeScript", "Java", "SQL", "DSA (500+ Problems)", "Probability & Statistics", "Optimization"] },
+  ],
+  sde: [
+    { group: "Languages", items: ["C++", "Java", "TypeScript", "JavaScript", "Python", "Go", "SQL", "C", "HTML5 / CSS3"] },
+    { group: "Backend, APIs & Databases", items: ["Node.js", "Express", "FastAPI", "REST APIs", "PostgreSQL", "MySQL", "Redis (Caching & Rate Limiting)", "Celery", "WebSockets & SSE"] },
+    { group: "Frontend, Cloud & DevOps", items: ["React 18/19", "Next.js 14", "Tailwind CSS", "Vite", "Zustand", "Docker", "Linux", "Git & GitHub Actions", "AWS (S3, DynamoDB, Lambda concepts)"] },
+    { group: "Testing, Security & Core CS", items: ["Pytest (173+ tests)", "Jest & JUnit", "Locust Stress Testing", "Bandit & Axe-Core", "Data Structures & Algorithms", "Object-Oriented Design", "Operating Systems", "Distributed Systems & DBMS"] },
+  ],
+};
+
+export const LAB_DATA = {
+  agenticRag: [
+    { dataset: "HotpotQA Dev", model: "Qwen2.5-3B", noRet: 0.231, fixedRag: 0.56, agentic: 0.508, qlora: 0.616, teacher7b: 0.587 },
+    { dataset: "MuSiQue", model: "Qwen2.5-3B", noRet: 0.085, fixedRag: 0.177, agentic: 0.2, qlora: 0.295, teacher7b: 0.309 },
+    { dataset: "2WikiMultihopQA", model: "Qwen2.5-3B", noRet: 0.22, fixedRag: 0.388, agentic: 0.325, qlora: 0.487, teacher7b: 0.4 },
+  ],
+  jusbuildAblation: [
+    { variant: "C_rewired_tau0.8 (Paper Eq.1)", score: 0.615, note: "CRF graph rewiring degrades imbalanced 13-role flow" },
+    { variant: "B_linear_chain CRF", score: 0.686, note: "Strong linear baseline without noisy rewiring" },
+    { variant: "D0_gru_pos_no_graph (Ours)", score: 0.801, note: "BiGRU + relative position feats (+0.116 over baseline)" },
+    { variant: "D0 Coarse 5-Section F1", score: 0.855, note: "High structural accuracy fed end-to-end into RAG" },
+  ],
+  edgeVision: {
+    fp32: { label: "FP32 PyTorch Baseline", p50: 38.5, p95: 48.2, p99: 53.6, fps: 20.7, vram: 1820, map50: 88.56, map5095: 69.11, slaPass: false },
+    int8: { label: "INT8 ONNX / TensorRT", p50: 24.8, p95: 31.3, p99: 34.8, fps: 31.9, vram: 760, map50: 87.32, map5095: 67.93, slaPass: true },
+    failureModes: [
+      { name: "Low-Light / IR Night Shift", check: "Contrast-normalized augmentation & threshold calibration", status: "PASS" },
+      { name: "Steam & Industrial Dust", check: "Temporal smoothing across ring-buffer frames", status: "PASS" },
+      { name: "Specular Metal Glare", check: "Hard-negative mining on reflective surfaces (FPR <= 2.5%)", status: "PASS" },
+      { name: "Steep High-Bay Angles", check: "Overhead perspective bounding-box containment", status: "PASS" },
+      { name: "Machinery Occlusion", check: "Partial worker/vest spatial association rules", status: "PASS" },
+      { name: "High-Speed Motion Blur", check: "Drop-oldest async RTSP queue preventing stale frame lag", status: "PASS" },
+      { name: "Distant Sub-24px Targets", check: "Small-anchor recall audit on 640x640 feature pyramid", status: "PASS" },
+    ],
+  },
+  fsmWorkflow: [
+    { phase: "1. PENDING", state: "IDEMPOTENT INIT", detail: "Payload validated; SHA-256 fingerprint checked against PostgreSQL control plane; job enqueued into Redis priority queue." },
+    { phase: "2. EXTRACTING", state: "S3 ENCRYPTED STAGE", detail: "Celery worker claims task behind circuit breaker and stages raw encrypted payload + checksum in AWS S3." },
+    { phase: "3. TRANSFORMING", state: "SCHEMA & KEY MAP", detail: "Dynamically inspects DynamoDB KeySchema; malformed records are quarantined cleanly to DLQ without halting batch." },
+    { phase: "4. LOADING", state: "BATCH + FULL JITTER", detail: "Writes 25 items/batch to Amazon DynamoDB; throttling triggers exponential backoff + full jitter retry loop." },
+    { phase: "5. VERIFYING", state: "CHECKSUM AUDIT", detail: "Cross-verifies S3 staging count & SHA-256 integrity against settled DynamoDB ledger." },
+    { phase: "6. COMPLETED", state: "TELEMETRY & WEBHOOKS", detail: "Emits Prometheus metrics, commits immutable audit log, and broadcasts HMAC-SHA256 signed webhooks." },
+  ],
+  deebugGuardrails: [
+    { layer: "Layer 1 — Intent Classifier", detail: "Detects direct code-dump / cheat requests before generation begins." },
+    { layer: "Layer 2 — Strict System Constraints", detail: "Enforces Socratic guidance, dry runs, and conceptual hints over full solutions." },
+    { layer: "Layer 3 — 50+ AST / Regex Rules", detail: "Scans candidate stream chunks for forbidden complete function/class implementations." },
+    { layer: "Layer 4 — Code-Density Heuristics", detail: "Measures syntactic token density vs prose explanation ratio in real time." },
+    { layer: "Layer 5 — Independent Judge LLM", detail: "Audits response compliance before final SSE release; regenerates on leak detection." },
+  ],
+};
+
+export const ACHIEVEMENTS = [
+  {
+    title: "500+ Algorithmic Problems Solved",
+    metric: "LeetCode & GeeksforGeeks (C++)",
+    description: "Focused on Dynamic Programming, Graphs, Trees, Binary Search, and algorithmic optimization.",
+    link: "",
+    linkLabel: "C++ Problem Solving",
+  },
+  {
+    title: "TensorTonic Verified From-Scratch ML",
+    metric: "NumPy & Autograd Foundations",
+    description: "Implemented reverse-mode autograd MLPs, Gaussian Naive Bayes, logistic regression loops, and vectorized activations from scratch.",
+    link: "https://www.tensortonic.com/profile/anuragsinghmusics",
+    linkLabel: "View TensorTonic Profile",
+  },
+  {
+    title: "High-Throughput Production Engineering",
+    metric: "3,000+ Problems @ <50 ms · 173 Tests",
+    description: "Built rate-limited Next.js/PostgreSQL/Redis backends (<50 ms) in Deebug and 173-test / 88.6%-coverage distributed pipelines.",
+    link: "https://github.com/anuragsinghmusics-wq/aws-cloud-workflow-orchestrator",
+    linkLabel: "View Orchestrator Repo",
+  },
+  {
+    title: "Teaching Assistant — DS & OS",
+    metric: "IIIT Raichur CSE",
+    description: "Guided peers and juniors through Data Structures, C++ memory models, and Operating Systems core concepts.",
+    link: "https://github.com/anuragsinghmusics-wq",
+    linkLabel: "GitHub Profile",
+  },
+];

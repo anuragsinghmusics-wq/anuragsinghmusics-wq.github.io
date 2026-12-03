@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anurag Kumar — AI / ML & Distributed Systems Engineer</title>
+  <meta name="description" content="Interactive engineering portfolio of Anurag Kumar (IIIT Raichur '27, Ex-AI Engineer Intern @ Dee Design House) featuring Agentic RAG, INT8 Edge Vision, Distributed Cloud Orchestration, and Full-Stack Systems." />
+  <meta property="og:title" content="Anurag Kumar — AI / ML & Distributed Systems Engineer" />
+  <meta property="og:description" content="Explore interactive ML/RAG benchmarks, INT8 Edge Vision latency gates, and distributed systems architecture." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Anurag Kumar Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">anurag.kumar</span>
+        <span class="brand-tag">IIIT-R '27</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#experience">Experience</a>
+        <a href="#labs">Interactive Labs</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Connect</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="role-pill-group" role="group" aria-label="Recruiter role lens">
+          <button type="button" class="role-btn is-active" data-track="all">All</button>
+          <button type="button" class="role-btn" data-track="ai">AI / ML</button>
+          <button type="button" class="role-btn" data-track="sde">SDE</button>
+        </div>
+        <button type="button" id="open-resume-btn" class="btn btn-outline btn-sm">Resume</button>
+        <button type="button" id="open-palette-btn" class="btn btn-icon" title="Command Palette (Ctrl+K)" aria-label="Open Command Palette">
+          <span class="kbd">⌘K</span>
+        </button>
+        <button type="button" id="theme-toggle-btn" class="btn btn-icon" title="Toggle Dark/Light Theme" aria-label="Toggle color theme">
+          <span id="theme-icon" aria-hidden="true">☀</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="availability-text">Open to 2027 New Grad &amp; AI / SDE Internships</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Anurag Kumar</span>
+          </h1>
+          <p id="hero-headline" class="hero-subtitle">
+            AI / ML Systems Engineer &amp; Distributed Software Engineer
+          </p>
+          <p id="hero-tagline" class="hero-desc">
+            I architect grounded LLM/Agentic RAG pipelines, INT8 edge vision inference, and fault-tolerant distributed backends that pass deterministic evaluation gates.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#labs" class="btn btn-primary">Launch Interactive Labs</a>
+            <button type="button" id="hero-resume-btn" class="btn btn-secondary">Dual-Track Resume</button>
+            <a href="https://github.com/anuragsinghmusics-wq" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              GitHub ↗
+            </a>
+            <a href="https://www.linkedin.com/in/anurag-singh-398a70322/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              LinkedIn ↗
+            </a>
+          </div>
+
+          <div id="hero-kpis" class="kpi-grid" aria-live="polite"></div>
+        </div>
+
+        <!-- Interactive Console / Systems Card -->
+        <div class="console-card">
+          <div class="console-header">
+            <div class="console-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="console-tabs" role="tablist" aria-label="Hero console mode">
+              <button type="button" class="console-tab is-active" data-console-tab="terminal" role="tab" aria-selected="true">Interactive CLI</button>
+              <button type="button" class="console-tab" data-console-tab="telemetry" role="tab" aria-selected="false">Systems Snapshot</button>
+            </div>
+          </div>
+
+          <!-- Terminal Tab -->
+          <div id="console-panel-terminal" class="console-body">
+            <div class="terminal-quick-cmds" aria-label="Quick terminal commands">
+              <button type="button" class="cmd-chip" data-cmd="whoami">whoami</button>
+              <button type="button" class="cmd-chip" data-cmd="exp">exp</button>
+              <button type="button" class="cmd-chip" data-cmd="benchmarks">benchmarks</button>
+              <button type="button" class="cmd-chip" data-cmd="projects --top">projects --top</button>
+              <button type="button" class="cmd-chip" data-cmd="contact">contact</button>
+              <button type="button" class="cmd-chip" data-cmd="help">help</button>
+            </div>
+            <div id="terminal-output" class="terminal-output" aria-live="polite"></div>
+            <form id="terminal-form" class="terminal-input-row">
+              <label for="terminal-input" class="terminal-prompt">anurag@iiitr:~$</label>
+              <input id="terminal-input" type="text" autocomplete="off" spellcheck="false" placeholder="Type a command (try 'benchmarks' or 'help')..." />
+            </form>
+          </div>
+
+          <!-- Telemetry Snapshot Tab -->
+          <div id="console-panel-telemetry" class="console-body is-hidden">
+            <div class="telemetry-panel">
+              <div class="telemetry-row">
+                <span class="telemetry-key">Current Education</span>
+                <span class="telemetry-val">B.Tech CSE @ IIIT Raichur (2023–2027)</span>
+              </div>
+              <div class="telemetry-row">
+                <span class="telemetry-key">Latest Role</span>
+                <span class="telemetry-val">AI Engineer Intern @ Dee Design House (Jun–Aug '26)</span>
+              </div>
+              <div class="telemetry-row">
+                <span class="telemetry-key">Production Impact</span>
+                <span class="telemetry-val">-35% latency · -30% LLM cost · &gt;90% test cov</span>
+              </div>
+              <div class="telemetry-row">
+                <span class="telemetry-key">Public Repos</span>
+                <span class="telemetry-val">25 Repositories across AI, CV, NLP &amp; Cloud</span>
+              </div>
+              <div class="telemetry-row">
+                <span class="telemetry-key">Live Deployed Demos</span>
+                <span class="telemetry-val">
+                  <a href="https://ai-dsa-chatbot-tutor.ai.studio" target="_blank" rel="noopener noreferrer">Deebug Tutor ↗</a> ·
+                  <a href="https://industrial-edge-vision-pipeline-aunyekockqwqfastl7s3df.streamlit.app/" target="_blank" rel="noopener noreferrer">Edge Vision ↗</a>
+                </span>
+              </div>
+              <div class="telemetry-signal-box">
+                <div class="signal-title">Architecture Principles Enforced Across Systems</div>
+                <ul class="signal-list">
+                  <li><strong>AST Grounding:</strong> Tree-sitter static validation eliminates hallucinated code claims.</li>
+                  <li><strong>Deterministic Gates:</strong> 7-failure-mode CV gate (&lt;35 ms SLA) &amp; Bandit/Locust CI checks.</li>
+                  <li><strong>Fault Tolerance:</strong> Full-jitter exponential backoff, UUID idempotency, DLQ replay.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">01 / Experience &amp; Education</span>
+            <h2>Production Engineering &amp; Academic Track</h2>
+          </div>
+          <p class="section-sub">Switch the <strong>All / AI-ML / SDE</strong> lens above to inspect tailored role highlights.</p>
+        </div>
+
+        <div class="exp-grid">
+          <div id="experience-list" class="exp-column"></div>
+
+          <aside class="edu-card">
+            <div class="edu-badge">Education</div>
+            <h3>Indian Institute of Information Technology (IIIT), Raichur</h3>
+            <p class="edu-degree">B.Tech in Computer Science and Engineering</p>
+            <p class="edu-meta">2023 – Expected May 2027 · Raichur, India</p>
+            <div class="edu-divider"></div>
+            <h4>Relevant Coursework (<span id="coursework-track-label">Unified</span>)</h4>
+            <div id="coursework-chips" class="chip-wrap"></div>
+            <div class="edu-divider"></div>
+            <div class="edu-highlights">
+              <div class="mini-stat">
+                <strong>500+</strong>
+                <span>DSA Problems (C++, LeetCode &amp; GFG)</span>
+              </div>
+              <div class="mini-stat">
+                <strong>25</strong>
+                <span>Public Engineering &amp; Research Repos</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Engineering Labs -->
+    <section id="labs" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">02 / Interactive Engineering Labs</span>
+            <h2>Inspect Live Benchmarks, Latency Gates &amp; State Machines</h2>
+          </div>
+          <p class="section-sub">Interactive visualizations powered by verified experimental &amp; CI benchmark outputs from my repositories.</p>
+        </div>
+
+        <div class="labs-shell">
+          <div class="labs-tablist" role="tablist" aria-label="Interactive engineering labs">
+            <button type="button" class="lab-tab is-active" data-lab="rag" role="tab" aria-selected="true">
+              <span class="lab-num">01</span> RAG &amp; Legal NLP Benchmarks
+            </button>
+            <button type="button" class="lab-tab" data-lab="vision" role="tab" aria-selected="false">
+              <span class="lab-num">02</span> INT8 Edge Vision &amp; Eval Gate
+            </button>
+            <button type="button" class="lab-tab" data-lab="fsm" role="tab" aria-selected="false">
+              <span class="lab-num">03</span> Cloud FSM &amp; 5-Layer Guardrail Lab
+            </button>
+          </div>
+
+          <!-- Lab 1: RAG & Legal NLP -->
+          <div id="lab-panel-rag" class="lab-panel">
+            <div class="lab-toolbar">
+              <div class="seg-control" role="group" aria-label="Benchmark suite">
+                <button type="button" class="seg-btn is-active" data-rag-mode="agentic">Agentic RAG + QLoRA (3 Datasets)</button>
+                <button type="button" class="seg-btn" data-rag-mode="jusbuild">JusBuild Legal Segmentation &amp; RAG</button>
+              </div>
+              <div id="rag-dataset-pills" class="seg-control" role="group" aria-label="Dataset selector">
+                <button type="button" class="seg-btn is-active" data-rag-ds="0">HotpotQA</button>
+                <button type="button" class="seg-btn" data-rag-ds="1">MuSiQue</button>
+                <button type="button" class="seg-btn" data-rag-ds="2">2WikiMultihopQA</button>
+              </div>
+            </div>
+            <div id="rag-lab-content" class="lab-content-grid"></div>
+          </div>
+
+          <!-- Lab 2: Edge Vision INT8 & Eval Gate -->
+          <div id="lab-panel-vision" class="lab-panel is-hidden">
+            <div id="vision-lab-content"></div>
+          </div>
+
+          <!-- Lab 3: Cloud FSM & Guardrails -->
+          <div id="lab-panel-fsm" class="lab-panel is-hidden">
+            <div id="fsm-lab-content"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Projects Grid -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">03 / Engineering &amp; Research Portfolio</span>
+            <h2>Featured Projects (<span id="project-count">10</span>)</h2>
+          </div>
+          <p class="section-sub">Ordered dynamically by the active track lens. Click any card for system architecture &amp; verified metrics.</p>
+        </div>
+
+        <div class="projects-controls">
+          <div class="filter-pills" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-pill is-active" data-cat="all">All Projects</button>
+            <button type="button" class="filter-pill" data-cat="ai">AI &amp; Agents</button>
+            <button type="button" class="filter-pill" data-cat="research">Research &amp; NLP</button>
+            <button type="button" class="filter-pill" data-cat="systems">Systems &amp; Cloud</button>
+            <button type="button" class="filter-pill" data-cat="fullstack">Full-Stack &amp; FinTech</button>
+          </div>
+          <div class="search-wrap">
+            <label for="project-search" class="sr-only">Search projects</label>
+            <input id="project-search" type="search" placeholder="Filter by PyTorch, LangGraph, FastAPI, Docker..." />
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills & Achievements -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">04 / Technical Stack &amp; Credentials</span>
+            <h2>Core Stack &amp; Engineering Milestones</h2>
+          </div>
+        </div>
+
+        <div id="skills-grid" class="skills-grid"></div>
+
+        <h3 class="sub-section-title">Verified Achievements &amp; Coding Profiles</h3>
+        <div id="achievements-grid" class="achievements-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact / Recruiter CTA -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <span class="eyebrow">05 / Let's Build Together</span>
+            <h2>Recruiting for 2027 New Grad or AI / SDE Internships?</h2>
+            <p class="contact-desc">
+              Available for AI/ML Engineering, Agentic Systems, and Distributed Backend/Full-Stack roles. Reach out directly or inspect my tailored resumes.
+            </p>
+            <div class="contact-actions">
+              <button type="button" id="copy-email-btn" class="btn btn-primary">
+                Copy Email: anuragsinghmusics@gmail.com
+              </button>
+              <a href="mailto:anuragsinghmusics@gmail.com" class="btn btn-secondary">Send Email ↗</a>
+              <a href="https://www.linkedin.com/in/anurag-singh-398a70322/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn ↗</a>
+              <a href="https://github.com/anuragsinghmusics-wq" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub ↗</a>
+              <a href="https://www.tensortonic.com/profile/anuragsinghmusics" target="_blank" rel="noopener noreferrer" class="btn btn-outline">TensorTonic ↗</a>
+            </div>
+            <div id="extra-profile-links" class="extra-links"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Anurag Kumar · Built for high-signal engineering evaluation · <a href="https://github.com/anuragsinghmusics-wq/anuragsinghmusics-wq" target="_blank" rel="noopener noreferrer">GitHub Profile README</a></p>
+      <p class="footer-hint">Press <span class="kbd">⌘K</span> or <span class="kbd">Ctrl+K</span> anywhere for Command Palette</p>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span id="modal-project-meta" class="modal-meta"></span>
+          <h3 id="modal-project-title"></h3>
+        </div>
+        <button type="button" class="btn btn-icon modal-close" data-close-modal="project-modal" aria-label="Close modal">✕</button>
+      </div>
+      <div id="modal-project-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Dual-Track Resume Modal -->
+  <div id="resume-modal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-panel modal-panel-wide">
+      <div class="modal-header">
+        <div>
+          <span class="modal-meta">Recruiter Resume Preview</span>
+          <h3 id="resume-modal-title">Anurag Kumar — Tailored Track View</h3>
+        </div>
+        <div class="resume-modal-controls">
+          <div class="seg-control" role="group" aria-label="Select resume track">
+            <button type="button" class="seg-btn is-active" data-resume-track="ai">AI / ML Track</button>
+            <button type="button" class="seg-btn" data-resume-track="sde">SDE Track</button>
+          </div>
+          <button type="button" id="print-resume-btn" class="btn btn-secondary btn-sm">Print / Save PDF</button>
+          <button type="button" class="btn btn-icon modal-close" data-close-modal="resume-modal" aria-label="Close resume modal">✕</button>
+        </div>
+      </div>
+      <div id="resume-modal-body" class="modal-body resume-sheet"></div>
+    </div>
+  </div>
+
+  <!-- Command Palette -->
+  <div id="palette-modal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="palette-label">
+    <div class="palette-panel">
+      <div class="palette-input-wrap">
+        <label id="palette-label" for="palette-input" class="sr-only">Command palette search</label>
+        <input id="palette-input" type="text" placeholder="Jump to project, switch AI/SDE track, toggle theme, open resume..." autocomplete="off" />
+        <button type="button" class="btn btn-icon btn-sm" data-close-modal="palette-modal" aria-label="Close command palette">Esc</button>
+      </div>
+      <ul id="palette-results" class="palette-results" role="listbox"></ul>
+    </div>
+  </div>
+
+  <div id="toast" class="toast is-hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
